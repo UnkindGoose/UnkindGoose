@@ -1,6 +1,6 @@
 ## Hey there! 
 
-I’m [**Dima**](https://www.zhogind.online), ML engineer from Saint Petersburg.
+I’m [**Dima**](https://www.zhogindima.online), ML engineer from Saint Petersburg.
 
 I do AI stuff and some other web/linux development occasionally.
 
